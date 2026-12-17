@@ -187,6 +187,7 @@ The Obsidian vault that held the plan before 2026-09-20 is a read-only archive;
 nothing in it is current.
 
 `CLAUDE.md` is the working conventions and the hard-won gotchas.
+Coding agents: start with `AGENTS.md`, which now carries them; `CLAUDE.md` imports it.
 `web/public/help/guides.json` is the in-app documentation, and
 `tests/test_docs.py` fails the build when it drifts from the screens it describes.
 
